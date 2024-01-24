@@ -4,9 +4,10 @@ This page is the plan for the black box implementing the part of the project tha
 # Input
 These inputs are divided into **real-time**:
 - Frequency breakdown
- - amplitude (volume) at each frequency range in a point in time
+  - amplitude (volume) at each frequency range in a point in time
 - librosa analysis
- - chords
+  - chords
+
 and **static** variables:
  - Spotify song metadata
  - genre
@@ -29,16 +30,21 @@ Two parts, start with preloading the information based on static variables, then
 To start off with, the video will be an abstract blob or noise, (anything you'd imagine as a default desktop background.
 ### Producing Static Image
 Color scheme based on genre
-
+Valence parameter will provide temperature center
 
 ## Real-time
 ### Animated Video
 The image could pulse at the tempo
+- Intensity of pulse based on danceability (Spotify API)
+
 or could pulse based on delta amplitude in bass frequency ranges
 Based on sound amplitude
 
+Different frequencies have different locations in screen
+- base is in the center, and higher frequencies radially push outward
+
 ### Responsiveness through Filters
-saturation and value can be determined through chord quality
+saturation through chord quality
 
 # Output
 video 

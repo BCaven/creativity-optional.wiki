@@ -41,10 +41,11 @@ or could pulse based on delta amplitude in bass frequency ranges
 Based on sound amplitude
 
 Different frequencies have different locations in screen
-- base is in the center, and higher frequencies radially push outward
+- bass is in the center, and higher frequencies radially push outward
 
 ### Responsiveness through Filters
-saturation through chord quality
+**saturation through chord quality**
+**value through volume**
 
 # Output
 video 

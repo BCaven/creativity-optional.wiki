@@ -1,0 +1,5 @@
+We are using spotipy to access Spotify's API
+https://spotipy.readthedocs.io/en/2.22.1/#getting-started
+
+Currently we are using the user-read-playback-position scope for Spotify API access
+- Scopes are not necessary to work with the API, but they let our users know exactly what information we are getting from Spotify

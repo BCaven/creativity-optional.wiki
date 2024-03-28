@@ -29,7 +29,7 @@ With both running you are done!
 
 The MacOS version of CO usees PyAudio (because SoundCard only works on Linux and Windows RIP) The dowside of this is that PyAudio doesn't natively support loopback, so we have to get it ourselves. Our current solution is to use BlackHole, a popular loopback driver
 
-Setting up the virtual environment
+* Setting up the virtual environment
 
 To setup the virtual environment on MacOS, run the following command:
 

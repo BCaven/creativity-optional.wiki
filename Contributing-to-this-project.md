@@ -14,4 +14,4 @@ The primary way to communicate with the creativity-optional server is using HTTP
 
 # making pull requests
 
-The `develop` and `main` branches are protected. The general workflow looks something like this: from `develop` make a new branch that works on a specific thing. After working on the code, push the new branch and make a `draft pull request`. When your contribution is ready it will be converted to a normal pull request and merged into develop.
+The `develop` and `main` branches are protected. The general workflow looks something like this: from `develop` make a new branch that works on a specific thing. After working on the code, push the new branch and make a [draft pull request(https://github.blog/2019-02-14-introducing-draft-pull-requests/). When your contribution is ready it will be converted to a normal pull request and merged into develop.

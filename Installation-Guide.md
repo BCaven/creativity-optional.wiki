@@ -33,7 +33,7 @@ Setting up the virtual environment
 
 To setup the virtual environment on MacOS, run the following command:
 
-source .venv/bin/activate
+`source .venv/bin/activate`
 
 Installing BlackHole
 

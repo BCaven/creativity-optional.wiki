@@ -13,7 +13,7 @@ You can retrieve the docker image from [docker hub](https://hub.docker.com/u/bca
 Make sure you have the right version for your operating system.
 
 You will also need a local audio client which you can grab from the latest [release](https://github.com/BCaven/creativity-optional/releases) or build your own.
-See [local audio clients] for more information.
+See [contributing to this project](https://github.com/BCaven/creativity-optional/wiki/Contributing-to-this-project) for more information.
 
 With everything downloaded, you should be ready to use the application.
 

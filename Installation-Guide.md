@@ -55,7 +55,7 @@ Your application will be available at `http://localhost:8000/`.
 
 In the current build, the Vue server and the local client also need to be run seperately as well. In a seperate window, for the local client, run the following:
 
-python3 src/macOS_pyaudio.py
+`python3 src/macOS_pyaudio.py`
 
 This will run the local client, and you should be able to see the raw data in the docker image.
 

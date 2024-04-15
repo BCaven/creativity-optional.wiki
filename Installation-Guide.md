@@ -51,6 +51,8 @@ https://github.com/ExistentialAudio/BlackHole/wiki/Multi-Output-Device
 
 When you're ready, start your application by running: `docker compose up --build`.
 
+- If docker throws an error related to npm or vite, then you may need to comment out lines 56-64 (the lines running npm commands) of the docker file. If you do this then you will definitely need to run the Vue server separately as described below.
+
 Your application will be available at `http://localhost:8000/`.
 
 In the current build, the Vue server and the local client also need to be run seperately as well. In a seperate window, for the local client, run the following:

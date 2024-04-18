@@ -1,3 +1,5 @@
+> NOTE: none of this is actually used, it is here as documentation of old ideas
+
 This page is the plan for the black box implementing the part of the project that takes in audio and audio metadata, and outputs a video.
 
 

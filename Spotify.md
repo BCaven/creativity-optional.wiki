@@ -1,3 +1,5 @@
+> NOTE: None of this is actually used in any way... it is here to document what was tried and later abandoned
+
 We are using spotipy to access Spotify's API
 https://spotipy.readthedocs.io/en/2.22.1/#getting-started
 

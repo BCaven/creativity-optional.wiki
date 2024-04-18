@@ -10,6 +10,11 @@ Most of the local audio servers that are python scripts can be run using `python
 
 The local application for miscellaneous scripts follows the same general format as the audio applications, but is generalized to keep track of several commands and serve them asynchronously.
 
+All of the main files *should* be well documented, I would recommend looking at them for more detailed information.
+Most of them also have a Task List at the top of the file with file-specific tasks.
+
+If you are looking for a place to start, checking off those tasks would be greatly appreciated.
+
 # developing your own local servers
 
 For examples, look at the `local_application/`  folder.

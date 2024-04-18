@@ -12,7 +12,7 @@ How to install and set up Creativity-Optional
 You can retrieve the docker image from [docker hub](https://hub.docker.com/u/bcaven)
 Make sure you have the right version for your operating system.
 
-You will also need a local audio client which you can grab from the latest [release](https://github.com/BCaven/creativity-optional/releases) or build your own.
+You will also need a local client which you can grab from the latest [release](https://github.com/BCaven/creativity-optional/releases) or build your own.
 See [contributing to this project](https://github.com/BCaven/creativity-optional/wiki/Contributing-to-this-project) for more information.
 
 With everything downloaded, you should be ready to use the application.

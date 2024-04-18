@@ -1,9 +1,10 @@
 Welcome to the creativity-optional wiki!
 
 # Overview
-Basically the goal is to convert audio (for now just music) into a video with abstract movement (dynamics) that represents the sound. This video can then be used to program lights, effectively having lights that sync with music.
+Basically the goal is to convert information into a dynamic video that reacts to the input. This video can then be used by other applications for whatever you want, but right now we are focusing on Desktop Wallpapers.
 
-We hope to make the images more meaningful than just pulsing with the volume of the audio.
+# Installing
+Please see the [installation](https://github.com/BCaven/creativity-optional/wiki/Installation-Guide) guide
 
-# How it works
-[Here](https://github.com/BCaven/creativity-optional/wiki/Pipeline) is info on the pipeline from audio to video.
+# Contributing
+Please see the [contribution](https://github.com/BCaven/creativity-optional/wiki/Contributing-to-this-project) guide
